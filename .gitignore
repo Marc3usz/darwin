@@ -9,3 +9,4 @@ out/
 *.pdb
 *.ilk
 *.log
+mendel_plots/
